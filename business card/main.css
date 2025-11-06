@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.card-image{
+    inline-size: 150px;
+}
+.card{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    max-inline-size: 500px;
+    margin-inline: auto;
+    text-align: center;
+    color: #2b2839;
+    background-color: #f8ffe5;
+    border-block-end: #5bf5cc 5px solid;
+    border-radius: 8px;
+}
+.card:hover{
+    color:  #5bf5cc;
+}
+.card img{
+    border-radius: 8px;
+}
